@@ -35,3 +35,5 @@ Use `$correct` when the same mistake has at least two examples. Prefer an archit
 Do not edit [`upstream.lock.json`](../../upstream.lock.json) to describe a local customization. The lock records the imported source. Put derivative behavior in the compatibility map, tests, and adaptation notes. [UPSTREAM.md](../../UPSTREAM.md) covers refreshes.
 
 Next: [Use the recipes and avoid the pitfalls](./10-recipes-and-pitfalls.md).
+
+Use `$reframe` when the goal is hard to name. It checks how relevant fields describe the problem and rewrites your description with terms you can reuse.

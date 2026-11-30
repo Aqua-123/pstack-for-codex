@@ -33,7 +33,7 @@ If none is available, refuse writable fan-out and run serially. Each brief names
 
 ## Dispatch, wait, steer, cancel, and retry
 
-Send a bounded prompt with the goal, evidence, ownership, stop condition, and required report. Start independent work together only after proving isolation. Wait through the supported agent wait surface. Do not poll by sleeping in a shell and do not restart an idle worker merely to inspect it.
+For a pstack delegate, start the brief with `Read <absolute path to poteto-mode/worker.md> before anything else.` Send a bounded prompt with the goal, evidence, ownership, stop condition, and required report. Start independent work together only after proving isolation. Wait through the supported agent wait surface. Do not poll by sleeping in a shell and do not restart an idle worker merely to inspect it.
 
 Steer an active child with a concise correction when the runtime supports steering. If steering is unavailable, allow safe bounded work to finish or cancel unsafe work. Cancellation is a request, not proof that writes stopped. Inspect the actual tree and partial outputs afterward. A child interruption permits at most one bounded retry with a fresh consolidated brief after reconciling partial state. Repeated interruption yields a labeled partial result or visible blocker.
 

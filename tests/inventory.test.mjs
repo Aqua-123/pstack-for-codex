@@ -17,9 +17,9 @@ test("fork and upstream identities remain separate", async () => {
   ]);
   assert.equal(manifest.version, "0.5.0");
   assert.equal(packageJson.version, "0.5.0");
-  assert.equal(lock.source.version, "0.15.42");
-  assert.equal(lock.source.commit, "bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7");
-  assert.equal(lock.inventory.fileCount, 560);
+  assert.equal(lock.source.version, "0.15.49");
+  assert.equal(lock.source.commit, "4d5593ed7f5d978ab643800443aad3d8c131d289");
+  assert.equal(lock.inventory.fileCount, 642);
 });
 
 test("inventory accounts for every upstream file, skill, and playbook", async () => {
@@ -28,8 +28,8 @@ test("inventory accounts for every upstream file, skill, and playbook", async ()
     readJson("compatibility/pstack-map.json"),
     listSkillRecords(root),
   ]);
-  assert.equal(new Set(lock.files.map((entry) => entry.path)).size, 560);
-  assert.equal(compatibility.entries.length, 560);
+  assert.equal(new Set(lock.files.map((entry) => entry.path)).size, 642);
+  assert.equal(compatibility.entries.length, 642);
   assert.deepEqual(
     new Set(compatibility.entries.map((entry) => entry.upstreamPath)),
     new Set(lock.files.map((entry) => entry.path)),
@@ -39,7 +39,7 @@ test("inventory accounts for every upstream file, skill, and playbook", async ()
     .map((entry) => entry.path.match(/^skills\/([^/]+)\/SKILL\.md$/)?.[1])
     .filter(Boolean)
     .sort();
-  assert.equal(upstreamSkills.length, 58);
+  assert.equal(upstreamSkills.length, 59);
   assert.equal(records.length, EXPECTED_SKILL_COUNT);
   assert.deepEqual(
     records.map((record) => record.directory).filter((name) => name !== "setup-benny").sort(),
@@ -51,10 +51,10 @@ test("inventory accounts for every upstream file, skill, and playbook", async ()
     .map((entry) => entry.path.match(/^skills\/poteto-mode\/playbooks\/([^/]+)\.md$/)?.[1])
     .filter(Boolean)
     .sort();
-  assert.equal(playbooks.length, 23);
+  assert.equal(playbooks.length, 22);
 });
 
-test("behavioral coverage maps all 58 upstream skills and all 23 playbooks", async () => {
+test("behavioral coverage maps every upstream skill and the bundled playbooks", async () => {
   const [lock, coverage, representative] = await Promise.all([
     readJson("upstream.lock.json"),
     readJson("evals/cases/coverage.yaml"),
@@ -69,7 +69,7 @@ test("behavioral coverage maps all 58 upstream skills and all 23 playbooks", asy
     .filter(Boolean)
     .sort();
   assert.deepEqual(coverage.upstream_skills.map((entry) => entry.id.slice(6)).sort(), upstreamSkills);
-  assert.deepEqual(coverage.playbooks.map((entry) => entry.id.slice(9)).sort(), playbooks);
+  assert.deepEqual(coverage.playbooks.map((entry) => entry.id.slice(9)).sort(), [...playbooks, "orchestrate"].sort());
   for (const entry of [...coverage.upstream_skills, ...coverage.playbooks]) {
     assert.equal(entry.verdict, "passed-offline-contract");
     assert.match(entry.disposition, /explicit-only/);

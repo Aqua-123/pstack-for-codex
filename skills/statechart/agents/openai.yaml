@@ -1,6 +1,6 @@
 interface:
   display_name: "statechart"
-  short_description: "Statechart"
+  short_description: "Draw a checked TLA+ model or Lean 4 proof as Mermaid."
   default_prompt: "Use $statechart for this task."
 policy:
   allow_implicit_invocation: false
