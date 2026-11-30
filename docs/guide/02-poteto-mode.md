@@ -1,6 +1,6 @@
 # Route work through `$poteto-mode`
 
-`$poteto-mode` matches the request to one of 23 playbooks and tracks the selected steps. It invokes other skills only when those steps need them.
+`$poteto-mode` matches the request to one of 23 playbooks and tracks the selected steps. It invokes other skills only when those steps need them. A delegated task starts by reading the [Poteto worker brief](../../skills/poteto-mode/worker.md).
 
 ![A dispatcher routes robots toward bug fix, feature, and investigation gates.](./images/router.jpg)
 

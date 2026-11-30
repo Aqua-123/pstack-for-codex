@@ -1,0 +1,8 @@
+interface:
+  display_name: "Reframe"
+  short_description: "Find the terms experts use and rewrite your description with them."
+  default_prompt: "Use $reframe to help me describe what I am building."
+policy:
+  products:
+    - CODEX
+  allow_implicit_invocation: false

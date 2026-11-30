@@ -1,6 +1,6 @@
 interface:
   display_name: "Reflect"
-  short_description: "Spawn three parallel review subagents over the active transcript, surface learnings, and route..."
+  short_description: "Propose durable skill improvements from the current task."
   default_prompt: "Use $reflect for this request."
 policy:
   products:

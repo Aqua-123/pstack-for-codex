@@ -1,6 +1,6 @@
 # pstack for Codex
 
-`pstack-for-codex` is a Codex-native derivative of [pstack](https://github.com/cursor/plugins/tree/main/pstack). It packages deliberate engineering workflows as 59 explicit-only skills and 23 Poteto Mode playbooks.
+`pstack-for-codex` is a Codex-native derivative of [pstack](https://github.com/cursor/plugins/tree/main/pstack). It packages deliberate engineering workflows as 60 explicit-only skills and 23 Poteto Mode playbooks.
 
 Use `$poteto-mode` for a substantial engineering task. It selects a playbook, records the work as verifiable steps, and invokes narrower skills when the steps need them. The parent task keeps authority for integration, external writes, commits, pushes, and the final result.
 
@@ -21,7 +21,7 @@ codex plugin list --json
 
 Codex CLI `0.153.4` does not expose an offline runtime skill-index command. The release suite validates the skill catalog from the installed artifact; start a new task to exercise prompt-time skill discovery.
 
-All 59 skills require explicit invocation. Codex stores their full identities under the `pstack-for-codex` namespace. In a prompt, invoke a skill with its registered `$name`:
+All 60 skills require explicit invocation. Codex stores their full identities under the `pstack-for-codex` namespace. In a prompt, invoke a skill with its registered `$name`:
 
 ```text
 $poteto-mode add a --json flag to this command. Keep text output byte-identical. Verify both modes.
@@ -54,12 +54,13 @@ The other skills are useful when you want one specific operation:
 |---|---|
 | [`$how`](./skills/how/SKILL.md) | Trace how a subsystem works. |
 | [`$why`](./skills/why/SKILL.md) | Answer why code reached its current shape from the record: the commits and PR discussion behind it, with inferences marked. |
+| [`$reframe`](./skills/reframe/SKILL.md) | Find the expert terms for your project and rewrite your description using verified sources. |
 | [`$recall`](./skills/recall/SKILL.md) | Rebuild recent project context through supported task history and live state. |
 | [`$architect`](./skills/architect/SKILL.md) | Settle types, callers, and module boundaries before implementation. |
 | [`$arena`](./skills/arena/SKILL.md) | Compare isolated attempts at the same brief. |
 | [`$swarm`](./skills/swarm/SKILL.md) | Cover independent slices or races and aggregate the result. |
 | [`$interrogate`](./skills/interrogate/SKILL.md) | Send adversaries to break a diff and keep only findings a rerun proves, using different verified model profiles when available. |
-| [`$statechart`](./skills/statechart/SKILL.md) | Check a TLA+ model and draw it as a Mermaid statechart with the shortest path to each broken rule. |
+| [`$statechart`](./skills/statechart/SKILL.md) | Draw a checked TLA+ model or Lean 4 proof as Mermaid. |
 | [`$create-formal-verification-skill`](./skills/create-formal-verification-skill/SKILL.md) | Prove one property that tests cannot reach and generate a project-local skill that rechecks it. |
 | [`$maintain-formal-verification-skill`](./skills/maintain-formal-verification-skill/SKILL.md) | Update and rerun a formal verification skill after the covered code changes. |
 | [`$tdd`](./skills/tdd/SKILL.md) | Reproduce a bug with a failing test before fixing it. |
@@ -132,6 +133,8 @@ codex plugin marketplace remove pstack-for-codex-local
 Plugin removal does not delete project or user files created by `$setup-pstack` or `$setup-benny`. Use those skills to inspect receipts and remove only unchanged, owned files. Benny configuration and mutable state survive uninstall unless the user separately authorizes a purge.
 
 ## Origin and maintenance
+
+The pstack 0.15.49 refresh adds `$reframe` and Lean 4 proof charts to `$statechart`. It also updates the design, reflection, writing, and worker guidance for Codex.
 
 This repository contains only the modified Codex version. It does not publish a raw upstream branch or snapshot commit, and the delivered checkout does not keep an upstream remote.
 

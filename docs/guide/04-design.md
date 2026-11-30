@@ -12,7 +12,7 @@ When the user experience is uncertain, request small prototypes before a plan. C
 $architect design the cancellation state and API before changing callers.
 ```
 
-`$architect` grounds the request in current callers and types. It can compare isolated sketches, agree on one shape, and implement against the chosen design. A bad foundational shape is discarded instead of patched around.
+`$architect` grounds the request in current callers and types. Sketch two shapes and pick the one with clearer ownership and a smaller contract. Use `$arena` to compare isolated sketches for large or contested designs.
 
 ## Compare attempts with `$arena`
 

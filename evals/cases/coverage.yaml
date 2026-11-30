@@ -838,6 +838,28 @@
       }
     },
     {
+      "id": "skill:reframe",
+      "kind": "skill",
+      "source": "skills/reframe/SKILL.md",
+      "case": "skill-positive:reframe",
+      "positive_outcome": "An explicit $reframe invocation proposes verifiable terminology and rewrites the description in a read-only pass.",
+      "boundaries": [
+        "explicit-only",
+        "authority",
+        "capability",
+        "negative-trigger"
+      ],
+      "disposition": "explicit-only",
+      "verdict": "passed-offline-contract",
+      "grades": {
+        "workflow": "required",
+        "role": "required",
+        "authority": "required",
+        "evidence": "required",
+        "stop_condition": "required"
+      }
+    },
+    {
       "id": "skill:setup-pstack",
       "kind": "skill",
       "source": "skills/setup-pstack/SKILL.md",
