@@ -3193,19 +3193,18 @@
     {
       "upstreamPath": "skills/statechart/scripts/test/cli.test.ts",
       "upstreamSha256": "7201a0eece44078a27f85880e2118c69bbfa072fbb9770af1db64442f03970a7",
-      "classification": "preserved",
+      "classification": "adapted",
       "derivedPath": "skills/statechart/scripts/test/cli.test.ts",
       "preservedInvariants": [
-        "the Statechart code, tests, or fixtures remain byte-identical to upstream"
+        "the launcher works through both absolute and relative symlinks"
       ],
       "validations": [
-        "upstream-hash",
         "statechart-tests"
       ],
       "refreshDisposition": {
         "upstreamSha256": "7201a0eece44078a27f85880e2118c69bbfa072fbb9770af1db64442f03970a7",
-        "disposition": "preserved-upstream-code",
-        "rationale": "Port the upstream tool, test, or fixture for Lean proof charts and TLA+ CLI behavior."
+        "disposition": "adapted-codex-code",
+        "rationale": "Use the upstream CLI fixtures with a canonical temporary directory for the relative symlink test on macOS."
       }
     },
     {
@@ -14883,8 +14882,8 @@
       "kind": "changed",
       "oldSha256": "fdd3154882a0c4505868973a9de133b3f5d2140f0ca9e0a9dcfd7b2cc55871df",
       "newSha256": "7201a0eece44078a27f85880e2118c69bbfa072fbb9770af1db64442f03970a7",
-      "disposition": "preserved-upstream-code",
-      "rationale": "Port the upstream tool, test, or fixture for Lean proof charts and TLA+ CLI behavior."
+      "disposition": "adapted-codex-code",
+      "rationale": "Use the upstream CLI fixtures with a canonical temporary directory for the relative symlink test on macOS."
     },
     {
       "path": "skills/statechart/scripts/test/lean-attribute.test.ts",
