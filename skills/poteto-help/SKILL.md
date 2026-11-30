@@ -127,3 +127,5 @@ For prompt wording, use the concise structure in [`references/prompting.md`](ref
 ## Reply
 
 Lead with the answer. Give at most one example prompt in a code block, then the link to that file. Keep it short unless the user asked for the whole map.
+
+Use `$reframe` when the goal is hard to name. It checks how relevant fields describe the problem and rewrites your description with terms you can reuse.
