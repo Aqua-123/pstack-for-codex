@@ -12,8 +12,8 @@
 
 | Classification | Files |
 |---|---:|
-| preserved | 500 |
-| adapted | 139 |
+| preserved | 499 |
+| adapted | 140 |
 | replaced | 2 |
 | provenance-only | 1 |
 
@@ -121,7 +121,7 @@ No candidate upstream snapshot was supplied, or it matches the lock.
 | `skills/statechart/scripts/lean/toolchain.ts` | added | preserved-upstream-code | Port the upstream tool, test, or fixture for Lean proof charts and TLA+ CLI behavior. |
 | `skills/statechart/scripts/run.ts` | changed | preserved-upstream-code | Port the upstream tool, test, or fixture for Lean proof charts and TLA+ CLI behavior. |
 | `skills/statechart/scripts/statechart.ts` | changed | preserved-upstream-code | Port the upstream tool, test, or fixture for Lean proof charts and TLA+ CLI behavior. |
-| `skills/statechart/scripts/test/cli.test.ts` | changed | preserved-upstream-code | Port the upstream tool, test, or fixture for Lean proof charts and TLA+ CLI behavior. |
+| `skills/statechart/scripts/test/cli.test.ts` | changed | adapted-codex-code | Use the upstream CLI fixtures with a canonical temporary directory for the relative symlink test on macOS. |
 | `skills/statechart/scripts/test/lean-attribute.test.ts` | added | preserved-upstream-code | Port the upstream tool, test, or fixture for Lean proof charts and TLA+ CLI behavior. |
 | `skills/statechart/scripts/test/lean-cli.test.ts` | added | preserved-upstream-code | Port the upstream tool, test, or fixture for Lean proof charts and TLA+ CLI behavior. |
 | `skills/statechart/scripts/test/lean-corpus/BranchFold/BranchFold.lean` | added | preserved-upstream-code | Port the upstream tool, test, or fixture for Lean proof charts and TLA+ CLI behavior. |
@@ -392,7 +392,7 @@ No candidate upstream snapshot was supplied, or it matches the lock.
 | `skills/statechart/scripts/test/charts/Braces.mmd` | preserved | `skills/statechart/scripts/test/charts/Braces.mmd` | upstream-hash, statechart-tests |
 | `skills/statechart/scripts/test/charts/Escapes.mmd` | preserved | `skills/statechart/scripts/test/charts/Escapes.mmd` | upstream-hash, statechart-tests |
 | `skills/statechart/scripts/test/charts/Phases.mmd` | preserved | `skills/statechart/scripts/test/charts/Phases.mmd` | upstream-hash, statechart-tests |
-| `skills/statechart/scripts/test/cli.test.ts` | preserved | `skills/statechart/scripts/test/cli.test.ts` | upstream-hash, statechart-tests |
+| `skills/statechart/scripts/test/cli.test.ts` | adapted | `skills/statechart/scripts/test/cli.test.ts` | statechart-tests |
 | `skills/statechart/scripts/test/config-fuzz.test.ts` | preserved | `skills/statechart/scripts/test/config-fuzz.test.ts` | upstream-hash, statechart-tests |
 | `skills/statechart/scripts/test/ConfigOracle.java` | preserved | `skills/statechart/scripts/test/ConfigOracle.java` | upstream-hash, statechart-tests |
 | `skills/statechart/scripts/test/corpus.test.ts` | preserved | `skills/statechart/scripts/test/corpus.test.ts` | upstream-hash, statechart-tests |
