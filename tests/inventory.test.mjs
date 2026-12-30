@@ -15,11 +15,11 @@ test("fork and upstream identities remain separate", async () => {
     readJson("package.json"),
     readJson("upstream.lock.json"),
   ]);
-  assert.equal(manifest.version, "0.5.0");
-  assert.equal(packageJson.version, "0.5.0");
-  assert.equal(lock.source.version, "0.15.49");
-  assert.equal(lock.source.commit, "4d5593ed7f5d978ab643800443aad3d8c131d289");
-  assert.equal(lock.inventory.fileCount, 642);
+  assert.equal(manifest.version, "0.6.0");
+  assert.equal(packageJson.version, "0.6.0");
+  assert.equal(lock.source.version, "0.15.51");
+  assert.equal(lock.source.commit, "aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb");
+  assert.equal(lock.inventory.fileCount, 643);
 });
 
 test("inventory accounts for every upstream file, skill, and playbook", async () => {
@@ -28,8 +28,8 @@ test("inventory accounts for every upstream file, skill, and playbook", async ()
     readJson("compatibility/pstack-map.json"),
     listSkillRecords(root),
   ]);
-  assert.equal(new Set(lock.files.map((entry) => entry.path)).size, 642);
-  assert.equal(compatibility.entries.length, 642);
+  assert.equal(new Set(lock.files.map((entry) => entry.path)).size, 643);
+  assert.equal(compatibility.entries.length, 643);
   assert.deepEqual(
     new Set(compatibility.entries.map((entry) => entry.upstreamPath)),
     new Set(lock.files.map((entry) => entry.path)),
@@ -39,7 +39,7 @@ test("inventory accounts for every upstream file, skill, and playbook", async ()
     .map((entry) => entry.path.match(/^skills\/([^/]+)\/SKILL\.md$/)?.[1])
     .filter(Boolean)
     .sort();
-  assert.equal(upstreamSkills.length, 59);
+  assert.equal(upstreamSkills.length, 60);
   assert.equal(records.length, EXPECTED_SKILL_COUNT);
   assert.deepEqual(
     records.map((record) => record.directory).filter((name) => name !== "setup-benny").sort(),

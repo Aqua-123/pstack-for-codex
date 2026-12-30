@@ -20,6 +20,16 @@ $reflect review this task for a reusable workflow correction.
 
 `$reflect` collects the current task through supported history or a bounded digest. It presents accepted, rejected, and backlog findings before editing a skill. The user must approve any skill edit because the change affects later tasks.
 
+## Prune agent-facing prose with `$no-prose`
+
+```text
+$no-prose audit the agent-facing docs in this repository.
+```
+
+[`$no-prose`](../../skills/no-prose/SKILL.md) reviews `AGENTS.md`, `CLAUDE.md`, project skills, and architecture docs in scope. It turns enforceable claims into code, types, lints, or tests, and deletes claims that existing checks already cover. If prose survives, it runs a three-arm blinded ablation with the [Eval playbook](../../skills/poteto-mode/playbooks/eval.md) and deletes text that misses the bar set in advance.
+
+`$correct` starts from recurring agent mistakes and encodes fixes. `$no-prose` works top-down through the prose you already have.
+
 ## Create a focused skill
 
 Use the installed `skill-creator` when available, or ask Codex to follow the repository's skill-authoring requirements. Keep the skill explicit-only unless you have a clear reason for automatic invocation. Add `agents/openai.yaml`, use relative resource paths, and test from an installed cache-like copy.
@@ -28,6 +38,8 @@ Two kinds of skill have their own generators. A skill that must drive your app a
 
 Use `$technical-writing` for documentation and `$unslop` for the final prose pass. Use the [authoring-a-skill playbook](../../skills/poteto-mode/playbooks/authoring-a-skill.md) when the change needs a full plan and evaluation.
 
+Use `$reframe` when the goal is hard to name. It checks how relevant fields describe the problem and rewrites your description with terms you can reuse.
+
 Use `$correct` when the same mistake has at least two examples. Prefer an architecture, type, lint, test, or tool constraint over a prose reminder. Use `$benchmark-checklist` before you preserve or publish a performance number.
 
 ## Keep provenance separate
@@ -35,5 +47,3 @@ Use `$correct` when the same mistake has at least two examples. Prefer an archit
 Do not edit [`upstream.lock.json`](../../upstream.lock.json) to describe a local customization. The lock records the imported source. Put derivative behavior in the compatibility map, tests, and adaptation notes. [UPSTREAM.md](../../UPSTREAM.md) covers refreshes.
 
 Next: [Use the recipes and avoid the pitfalls](./10-recipes-and-pitfalls.md).
-
-Use `$reframe` when the goal is hard to name. It checks how relevant fields describe the problem and rewrites your description with terms you can reuse.

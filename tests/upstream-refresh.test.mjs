@@ -58,7 +58,7 @@ test("refresh ledger pins every source delta, addition, and deletion", async () 
   const current = new Map(lock.files.map((entry) => [entry.path, entry.sha256]));
   const changed = [...current].filter(([name, hash]) => previous.get(name) !== hash);
   const deleted = [...previous.keys()].filter((name) => !current.has(name));
-  assert.equal(changed.length, 160);
+  assert.equal(changed.length, 162);
   assert.equal(deleted.length, 10);
   assert.deepEqual(
     new Set(map.refreshDecisions.map((entry) => entry.path)),
@@ -66,6 +66,7 @@ test("refresh ledger pins every source delta, addition, and deletion", async () 
   );
   const added = map.refreshDecisions.filter((entry) => entry.kind === "added").map((entry) => entry.path);
   assert.deepEqual(added.filter((name) => !name.startsWith("skills/statechart/")).sort(), [
+    "skills/no-prose/SKILL.md",
     "skills/poteto-mode/worker.md",
     "skills/reframe/SKILL.md",
   ]);

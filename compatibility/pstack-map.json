@@ -3,8 +3,8 @@
   "upstream": {
     "repository": "https://github.com/cursor/plugins",
     "subdirectory": "pstack",
-    "commit": "4d5593ed7f5d978ab643800443aad3d8c131d289",
-    "version": "0.15.49"
+    "commit": "aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb",
+    "version": "0.15.51"
   },
   "classifications": [
     "preserved",
@@ -15,7 +15,7 @@
   "entries": [
     {
       "upstreamPath": ".cursor-plugin/plugin.json",
-      "upstreamSha256": "dc4301b77a7e4020c8ba0179fb1fe7f6b065f2482b8f8aafd03a57ef9274926d",
+      "upstreamSha256": "3e01703abde9e1449ce20e3cc89d206c75462eeed91e70518895c57c997356d4",
       "classification": "replaced",
       "derivedPath": ".codex-plugin/plugin.json",
       "preservedInvariants": [
@@ -28,7 +28,7 @@
         "installed-plugin"
       ],
       "refreshDisposition": {
-        "upstreamSha256": "dc4301b77a7e4020c8ba0179fb1fe7f6b065f2482b8f8aafd03a57ef9274926d",
+        "upstreamSha256": "3e01703abde9e1449ce20e3cc89d206c75462eeed91e70518895c57c997356d4",
         "disposition": "replaced-by-codex-manifest",
         "rationale": "Keep the supported Codex manifest, version and namespace."
       }
@@ -400,7 +400,7 @@
     },
     {
       "upstreamPath": "docs/guide/09-make-it-yours.md",
-      "upstreamSha256": "4df83ef7dc44364921a9663c7d426a1b4d0acab6a0490ef1769257b51b74e65a",
+      "upstreamSha256": "13b1a5d079d5d493f9e9ab97bf3461b7eacd882bdc848bcb75bfd3ae810ddd51",
       "classification": "adapted",
       "derivedPath": "docs/guide/09-make-it-yours.md",
       "preservedInvariants": [
@@ -410,9 +410,9 @@
         "documentation"
       ],
       "refreshDisposition": {
-        "upstreamSha256": "4df83ef7dc44364921a9663c7d426a1b4d0acab6a0490ef1769257b51b74e65a",
-        "disposition": "retained-codex-contract",
-        "rationale": "Keep Codex skill and history paths and optional profile setup."
+        "upstreamSha256": "13b1a5d079d5d493f9e9ab97bf3461b7eacd882bdc848bcb75bfd3ae810ddd51",
+        "disposition": "adapted-codex-workflow",
+        "rationale": "Document $no-prose and $reframe with Codex skill and history paths."
       }
     },
     {
@@ -551,7 +551,7 @@
     },
     {
       "upstreamPath": "plugin.json",
-      "upstreamSha256": "17dbbf3dcda034e43121cc48e55399b5baf02e0e84290ab06f0e4b797e17979d",
+      "upstreamSha256": "2c873f28bbb638662ccbf5fcd9600c26fe872b63eb04a1fb29e773fe4044a622",
       "classification": "replaced",
       "derivedPath": ".codex-plugin/plugin.json",
       "preservedInvariants": [
@@ -562,14 +562,14 @@
         "installed-plugin"
       ],
       "refreshDisposition": {
-        "upstreamSha256": "17dbbf3dcda034e43121cc48e55399b5baf02e0e84290ab06f0e4b797e17979d",
+        "upstreamSha256": "2c873f28bbb638662ccbf5fcd9600c26fe872b63eb04a1fb29e773fe4044a622",
         "disposition": "replaced-by-codex-manifest",
         "rationale": "Keep the supported Codex manifest, version and namespace."
       }
     },
     {
       "upstreamPath": "README.md",
-      "upstreamSha256": "c35f543c96e970360a7a57ef08af7dc4d123b02b93d91cb94b5f463052ba9b38",
+      "upstreamSha256": "d748ce1975d7055beb10d8c50af9801cd7c5867c94b597b51cce6650ef7fe688",
       "classification": "adapted",
       "derivedPath": "README.md",
       "preservedInvariants": [
@@ -579,7 +579,7 @@
         "documentation"
       ],
       "refreshDisposition": {
-        "upstreamSha256": "c35f543c96e970360a7a57ef08af7dc4d123b02b93d91cb94b5f463052ba9b38",
+        "upstreamSha256": "d748ce1975d7055beb10d8c50af9801cd7c5867c94b597b51cce6650ef7fe688",
         "disposition": "adapted-codex-workflow",
         "rationale": "Describe the refreshed capability, preserve native marketplace installation and explicit-only routing."
       }
@@ -936,6 +936,23 @@
       }
     },
     {
+      "upstreamPath": "skills/no-prose/SKILL.md",
+      "upstreamSha256": "95434ab1187858c5f8025a2186d8dbef1b0791d3ea184e246fc1e6b8bbb8d070",
+      "classification": "adapted",
+      "derivedPath": "skills/no-prose/SKILL.md",
+      "preservedInvariants": [
+        "the skill or supporting resource preserves its user-visible purpose"
+      ],
+      "validations": [
+        "skill-behavior"
+      ],
+      "refreshDisposition": {
+        "upstreamSha256": "95434ab1187858c5f8025a2186d8dbef1b0791d3ea184e246fc1e6b8bbb8d070",
+        "disposition": "adapted-codex-workflow",
+        "rationale": "Add the prose audit as an explicit-only skill with Codex skill paths, supported run evidence, and scope-bound edits."
+      }
+    },
+    {
       "upstreamPath": "skills/poteto-help/references/prompting.md",
       "upstreamSha256": "463f450c44a60afd001a2f69fdf8a5dea174351f339369b12ec3c41515e564d3",
       "classification": "adapted",
@@ -954,7 +971,7 @@
     },
     {
       "upstreamPath": "skills/poteto-help/references/recipes.md",
-      "upstreamSha256": "5323aca73a39a3b607c2bb22cd33551fe893563dfd4b104df838da010e9fc702",
+      "upstreamSha256": "2ae5ce6cfd8724a23a01e95863768aa30f2128564327a5abb688a336f31727ce",
       "classification": "adapted",
       "derivedPath": "skills/poteto-help/references/recipes.md",
       "preservedInvariants": [
@@ -964,9 +981,9 @@
         "skill-behavior"
       ],
       "refreshDisposition": {
-        "upstreamSha256": "5323aca73a39a3b607c2bb22cd33551fe893563dfd4b104df838da010e9fc702",
-        "disposition": "port-upstream-with-codex-adaptations",
-        "rationale": "Port the upstream change while keeping Codex roles, profile inheritance, lifecycle authority, and parent-owned pushes and merges."
+        "upstreamSha256": "2ae5ce6cfd8724a23a01e95863768aa30f2128564327a5abb688a336f31727ce",
+        "disposition": "adapted-codex-workflow",
+        "rationale": "Add the $reframe and $no-prose recipes in explicit Codex form."
       }
     },
     {
@@ -980,11 +997,11 @@
         "skill-behavior",
         "skill-surface"
       ],
-      "upstreamSha256": "44de18df5fd7ff21673e9ea83cd00f20059c0c0248a0cfbdcbd8f469a50e145b",
+      "upstreamSha256": "6fe8944414549949da1f4ae23935c7b238a24c54a35b77314ce30d1a40614412",
       "refreshDisposition": {
-        "upstreamSha256": "44de18df5fd7ff21673e9ea83cd00f20059c0c0248a0cfbdcbd8f469a50e145b",
+        "upstreamSha256": "6fe8944414549949da1f4ae23935c7b238a24c54a35b77314ce30d1a40614412",
         "disposition": "adapted-codex-workflow",
-        "rationale": "Bring over portable workflow guidance while preserving the Codex runtime, authority, and explicit activation conventions."
+        "rationale": "Route to $reframe, $no-prose, and Lean 4 proof charts."
       }
     },
     {
@@ -1017,8 +1034,8 @@
       ],
       "refreshDisposition": {
         "upstreamSha256": "613c7b3079779ecfa27e1fb41a082711b5a1207e720b87f75c3aaa9b25aac480",
-        "disposition": "codex-worker-dispatch",
-        "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+        "disposition": "retained-codex-contract",
+        "rationale": "File unchanged. The upstream edit only drops the fast-versus-standard speed choice or changes a default model name. Codex model and effort selection lives in the runtime contract."
       }
     },
     {
@@ -1034,8 +1051,8 @@
       ],
       "refreshDisposition": {
         "upstreamSha256": "2a8856b7e11590f6faba87c11520e0a20f46c78dbfdaac5eceab48ea308bf787",
-        "disposition": "codex-worker-dispatch",
-        "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+        "disposition": "retained-codex-contract",
+        "rationale": "File unchanged. Upstream lets an owner force-push its own rebased branch. Codex keeps publication with the parent under the runtime contract."
       }
     },
     {
@@ -1051,8 +1068,8 @@
       ],
       "refreshDisposition": {
         "upstreamSha256": "3dc6961df12a74a917571c21de482b42939b728cb4879d1852c51fd9fbabd152",
-        "disposition": "codex-worker-dispatch",
-        "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+        "disposition": "retained-codex-contract",
+        "rationale": "File unchanged. The upstream edit only follows a heading removed from its shorter Opening a PR playbook, which Codex does not adopt."
       }
     },
     {
@@ -1069,7 +1086,7 @@
       "refreshDisposition": {
         "upstreamSha256": "06fed1fa997c8899d7365fb0f21c0177084fcb8d0561841d2eca753660f63a85",
         "disposition": "retained-codex-contract",
-        "rationale": "Keep the Codex GitHub watcher and verified review/merge controls."
+        "rationale": "File unchanged. Codex keeps the full merge-frontier loop instead of the shorter upstream version."
       }
     },
     {
@@ -1085,13 +1102,13 @@
       ],
       "refreshDisposition": {
         "upstreamSha256": "eef68686ea0128d36979c39ce88f5cd5c248eb4e58f1ca3229692b9902961170",
-        "disposition": "codex-worker-dispatch",
-        "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+        "disposition": "adapted-codex-workflow",
+        "rationale": "Drop the reference to the retired architect fan-out before a fix is designed. Codex model selection stays in the runtime contract."
       }
     },
     {
       "upstreamPath": "skills/poteto-mode/playbooks/eval.md",
-      "upstreamSha256": "369bfda8bf305fb57bf4cabada7862c41dc21f1dc0ad7993cfcd29d0a4d99a68",
+      "upstreamSha256": "196940939bf05151705705e333ef73e12beabe8c362f4a4593aa69fe6705cb9f",
       "classification": "adapted",
       "derivedPath": "skills/poteto-mode/playbooks/eval.md",
       "preservedInvariants": [
@@ -1101,9 +1118,9 @@
         "skill-behavior"
       ],
       "refreshDisposition": {
-        "upstreamSha256": "369bfda8bf305fb57bf4cabada7862c41dc21f1dc0ad7993cfcd29d0a4d99a68",
-        "disposition": "codex-worker-dispatch",
-        "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+        "upstreamSha256": "196940939bf05151705705e333ef73e12beabe8c362f4a4593aa69fe6705cb9f",
+        "disposition": "adapted-codex-workflow",
+        "rationale": "Port preregistration, control arms, repeated trials, deterministic-first grading, and adherence checks. Codex uses supported task history and the arena judge fallback."
       }
     },
     {
@@ -1119,8 +1136,8 @@
       ],
       "refreshDisposition": {
         "upstreamSha256": "beb7b527049eab12052deac8a32e6ee7f6cf26e7ebffb3c3f5d6cead1ec7df7e",
-        "disposition": "codex-worker-dispatch",
-        "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+        "disposition": "adapted-codex-workflow",
+        "rationale": "Update the design step to match the shorter architect workflow. Codex model selection stays in the runtime contract."
       }
     },
     {
@@ -1136,8 +1153,8 @@
       ],
       "refreshDisposition": {
         "upstreamSha256": "a1d71e026d648991646533539939641f33508d5a02340f5041482ddd58116216",
-        "disposition": "codex-worker-dispatch",
-        "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+        "disposition": "retained-codex-contract",
+        "rationale": "File unchanged. The upstream edit only drops the fast-versus-standard speed choice or changes a default model name. Codex model and effort selection lives in the runtime contract."
       }
     },
     {
@@ -1171,7 +1188,7 @@
       "refreshDisposition": {
         "upstreamSha256": "98e0ed1acc5410fd23ed52cc399346c7c3f83f9f6f7068f8cc52d95ff84ab653",
         "disposition": "retained-codex-contract",
-        "rationale": "Keep the checked Codex program-plan variant that still serves downstream orchestration."
+        "rationale": "File unchanged. Codex keeps the plan skeleton and its checker instead of the shorter upstream version."
       }
     },
     {
@@ -1188,7 +1205,7 @@
       "refreshDisposition": {
         "upstreamSha256": "a14cf04833cd6a3eb899fb8814759c937294d0faa3da1ef09d568f45002026b4",
         "disposition": "retained-codex-contract",
-        "rationale": "Keep the equivalent ready-PR and 40-line description contracts through Codex-supported GitHub routes."
+        "rationale": "File unchanged. Codex keeps the detailed forge, stack, and description rules instead of the shorter upstream version."
       }
     },
     {
@@ -1221,8 +1238,8 @@
       ],
       "refreshDisposition": {
         "upstreamSha256": "0eb3130e34798cdc0971eb1b3582856cb81023ccab0abeb64301458660be15a1",
-        "disposition": "codex-worker-dispatch",
-        "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+        "disposition": "retained-codex-contract",
+        "rationale": "File unchanged. The upstream edit only drops the fast-versus-standard speed choice or changes a default model name. Codex model and effort selection lives in the runtime contract."
       }
     },
     {
@@ -1255,8 +1272,8 @@
       ],
       "refreshDisposition": {
         "upstreamSha256": "f11ff3c3ff0ea09d3ce2db0a3c11be3a3c11c279c04b83324723d0e0f984755b",
-        "disposition": "codex-worker-dispatch",
-        "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+        "disposition": "adapted-codex-workflow",
+        "rationale": "Update the design step to match the shorter architect workflow. Codex model selection stays in the runtime contract."
       }
     },
     {
@@ -1272,8 +1289,8 @@
       ],
       "refreshDisposition": {
         "upstreamSha256": "79634d9bbc1a6fef3fa5c852c1c723d525f7fab45568e9637121e4afc058405f",
-        "disposition": "codex-worker-dispatch",
-        "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+        "disposition": "retained-codex-contract",
+        "rationale": "File unchanged. The upstream edit only drops the fast-versus-standard speed choice or changes a default model name. Codex model and effort selection lives in the runtime contract."
       }
     },
     {
@@ -1289,8 +1306,8 @@
       ],
       "refreshDisposition": {
         "upstreamSha256": "15a6b61eeb89e2dd66ab8254f7c6807694a06eb103342983a7620f10c942ecf9",
-        "disposition": "codex-worker-dispatch",
-        "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+        "disposition": "retained-codex-contract",
+        "rationale": "File unchanged. The upstream edit only drops the fast-versus-standard speed choice or changes a default model name. Codex model and effort selection lives in the runtime contract."
       }
     },
     {
@@ -1306,8 +1323,8 @@
       ],
       "refreshDisposition": {
         "upstreamSha256": "486a6211859eeacfc9a85c7a9d2632b7dddecad189a6b2551212ef274ef1d85c",
-        "disposition": "codex-worker-dispatch",
-        "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+        "disposition": "retained-codex-contract",
+        "rationale": "File unchanged. Codex keeps its own one-PR-at-a-time landing loop and watcher steps instead of the upstream queued-stack watch."
       }
     },
     {
@@ -1323,8 +1340,8 @@
       ],
       "refreshDisposition": {
         "upstreamSha256": "a2d5e20b544835755407b9bdd945e2b595d2e5f826b44c438cbadf92e7efd797",
-        "disposition": "codex-worker-dispatch",
-        "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+        "disposition": "retained-codex-contract",
+        "rationale": "File unchanged. The upstream edit only drops the fast-versus-standard speed choice or changes a default model name. Codex model and effort selection lives in the runtime contract."
       }
     },
     {
@@ -1357,8 +1374,8 @@
       ],
       "refreshDisposition": {
         "upstreamSha256": "2d4d3dcc9e4ddff4770c5f2a254c7915e6bbed968861cfa0c3c45bd04f99b3a5",
-        "disposition": "codex-worker-dispatch",
-        "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+        "disposition": "retained-codex-contract",
+        "rationale": "File unchanged. The upstream edit only drops the fast-versus-standard speed choice or changes a default model name. Codex model and effort selection lives in the runtime contract."
       }
     },
     {
@@ -2186,7 +2203,7 @@
     },
     {
       "upstreamPath": "skills/statechart/references/render.md",
-      "upstreamSha256": "f2f97456246a8ee2d06e2999b347248dd9697ead0b73be3d30030eefad1e1a9b",
+      "upstreamSha256": "bc96fbf39d013fd8f580fba0a3a4edd49e939bf7e9c03f4f045cb6d13d897f84",
       "classification": "adapted",
       "derivedPath": "skills/statechart/references/render.md",
       "preservedInvariants": [
@@ -2196,7 +2213,7 @@
         "skill-behavior"
       ],
       "refreshDisposition": {
-        "upstreamSha256": "f2f97456246a8ee2d06e2999b347248dd9697ead0b73be3d30030eefad1e1a9b",
+        "upstreamSha256": "bc96fbf39d013fd8f580fba0a3a4edd49e939bf7e9c03f4f045cb6d13d897f84",
         "disposition": "adapted-codex-workflow",
         "rationale": "Bring in Lean chart rendering and retain the existing Pele install boundary."
       }
@@ -11129,7 +11146,7 @@
     },
     {
       "upstreamPath": "skills/statechart/SKILL.md",
-      "upstreamSha256": "b43d453c3ce13b94128fe3eb3bd73fab88b584799bd99e1bd1e3905dec50a62f",
+      "upstreamSha256": "2797da48cd8378b4667fca315d535f21340872763934db950b120ebb578f9e47",
       "classification": "adapted",
       "derivedPath": "skills/statechart/SKILL.md",
       "preservedInvariants": [
@@ -11139,7 +11156,7 @@
         "skill-behavior"
       ],
       "refreshDisposition": {
-        "upstreamSha256": "b43d453c3ce13b94128fe3eb3bd73fab88b584799bd99e1bd1e3905dec50a62f",
+        "upstreamSha256": "2797da48cd8378b4667fca315d535f21340872763934db950b120ebb578f9e47",
         "disposition": "adapted-codex-workflow",
         "rationale": "Add Lean proof charts while preserving the Codex parent task's install and network authority."
       }
@@ -11294,15 +11311,15 @@
     "to": {
       "repository": "https://github.com/cursor/plugins",
       "subdirectory": "pstack",
-      "commit": "4d5593ed7f5d978ab643800443aad3d8c131d289",
-      "version": "0.15.49",
-      "retrievedAt": "2026-11-30",
+      "commit": "aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb",
+      "version": "0.15.51",
+      "retrievedAt": "2026-12-30",
       "license": "MIT",
       "licenseFile": "LICENSE"
     },
     "deltaCounts": {
-      "added": 92,
-      "changed": 68,
+      "added": 93,
+      "changed": 69,
       "deleted-or-renamed": 10
     },
     "fromFiles": [
@@ -14113,7 +14130,7 @@
       "path": ".cursor-plugin/plugin.json",
       "kind": "changed",
       "oldSha256": "4b0f620c54b2ef28f89808d3e37ba74949bc24f9d5e05081f4a76ec4e3a942f6",
-      "newSha256": "dc4301b77a7e4020c8ba0179fb1fe7f6b065f2482b8f8aafd03a57ef9274926d",
+      "newSha256": "3e01703abde9e1449ce20e3cc89d206c75462eeed91e70518895c57c997356d4",
       "disposition": "replaced-by-codex-manifest",
       "rationale": "Keep the supported Codex manifest, version and namespace."
     },
@@ -14177,9 +14194,9 @@
       "path": "docs/guide/09-make-it-yours.md",
       "kind": "changed",
       "oldSha256": "50642f7f894988f7c263700f46478e7aed7eb94a257683350d91a9a0d70dc141",
-      "newSha256": "4df83ef7dc44364921a9663c7d426a1b4d0acab6a0490ef1769257b51b74e65a",
-      "disposition": "retained-codex-contract",
-      "rationale": "Keep Codex skill and history paths and optional profile setup."
+      "newSha256": "13b1a5d079d5d493f9e9ab97bf3461b7eacd882bdc848bcb75bfd3ae810ddd51",
+      "disposition": "adapted-codex-workflow",
+      "rationale": "Document $no-prose and $reframe with Codex skill and history paths."
     },
     {
       "path": "docs/harness/claude-code.md",
@@ -14193,7 +14210,7 @@
       "path": "plugin.json",
       "kind": "changed",
       "oldSha256": "007b81ad0923dee703af12393223d2af358740006ef086c499b2017b1acff8e3",
-      "newSha256": "17dbbf3dcda034e43121cc48e55399b5baf02e0e84290ab06f0e4b797e17979d",
+      "newSha256": "2c873f28bbb638662ccbf5fcd9600c26fe872b63eb04a1fb29e773fe4044a622",
       "disposition": "replaced-by-codex-manifest",
       "rationale": "Keep the supported Codex manifest, version and namespace."
     },
@@ -14201,7 +14218,7 @@
       "path": "README.md",
       "kind": "changed",
       "oldSha256": "3a5ba29cdd573ce9a263436c61841cfc571f5286508d3f71dd62efe6bfbf3a5d",
-      "newSha256": "c35f543c96e970360a7a57ef08af7dc4d123b02b93d91cb94b5f463052ba9b38",
+      "newSha256": "d748ce1975d7055beb10d8c50af9801cd7c5867c94b597b51cce6650ef7fe688",
       "disposition": "adapted-codex-workflow",
       "rationale": "Describe the refreshed capability, preserve native marketplace installation and explicit-only routing."
     },
@@ -14278,36 +14295,52 @@
       "rationale": "Keep the Codex comment-review profile and generic-agent fallback."
     },
     {
+      "path": "skills/no-prose/SKILL.md",
+      "kind": "added",
+      "oldSha256": null,
+      "newSha256": "95434ab1187858c5f8025a2186d8dbef1b0791d3ea184e246fc1e6b8bbb8d070",
+      "disposition": "adapted-codex-workflow",
+      "rationale": "Add the prose audit as an explicit-only skill with Codex skill paths, supported run evidence, and scope-bound edits."
+    },
+    {
+      "path": "skills/poteto-help/references/recipes.md",
+      "kind": "changed",
+      "oldSha256": "5323aca73a39a3b607c2bb22cd33551fe893563dfd4b104df838da010e9fc702",
+      "newSha256": "2ae5ce6cfd8724a23a01e95863768aa30f2128564327a5abb688a336f31727ce",
+      "disposition": "adapted-codex-workflow",
+      "rationale": "Add the $reframe and $no-prose recipes in explicit Codex form."
+    },
+    {
       "path": "skills/poteto-help/SKILL.md",
       "kind": "changed",
       "oldSha256": "5b14be54fc543b8f282953febc641f19f03919e7f77858347baa6957522f0c51",
-      "newSha256": "44de18df5fd7ff21673e9ea83cd00f20059c0c0248a0cfbdcbd8f469a50e145b",
+      "newSha256": "6fe8944414549949da1f4ae23935c7b238a24c54a35b77314ce30d1a40614412",
       "disposition": "adapted-codex-workflow",
-      "rationale": "Bring over portable workflow guidance while preserving the Codex runtime, authority, and explicit activation conventions."
+      "rationale": "Route to $reframe, $no-prose, and Lean 4 proof charts."
     },
     {
       "path": "skills/poteto-mode/playbooks/autonomous-run.md",
       "kind": "changed",
       "oldSha256": "e74323411b5a760ffa7393d908d07fed420c68f8dc2aed1267505eaeadf130f2",
       "newSha256": "613c7b3079779ecfa27e1fb41a082711b5a1207e720b87f75c3aaa9b25aac480",
-      "disposition": "codex-worker-dispatch",
-      "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+      "disposition": "retained-codex-contract",
+      "rationale": "File unchanged. The upstream edit only drops the fast-versus-standard speed choice or changes a default model name. Codex model and effort selection lives in the runtime contract."
     },
     {
       "path": "skills/poteto-mode/playbooks/autopilot-full.md",
       "kind": "changed",
       "oldSha256": "2da35982565c6cf1dbe25f7a05ccae28f7729389aefc6dbb3e010eb883abdd19",
       "newSha256": "2a8856b7e11590f6faba87c11520e0a20f46c78dbfdaac5eceab48ea308bf787",
-      "disposition": "codex-worker-dispatch",
-      "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+      "disposition": "retained-codex-contract",
+      "rationale": "File unchanged. Upstream lets an owner force-push its own rebased branch. Codex keeps publication with the parent under the runtime contract."
     },
     {
       "path": "skills/poteto-mode/playbooks/autopilot-stack.md",
       "kind": "changed",
       "oldSha256": "34de4bb101dd56524d8067c73bba5988ead6f93d3ab8f96ac13a6adcb43696cb",
       "newSha256": "3dc6961df12a74a917571c21de482b42939b728cb4879d1852c51fd9fbabd152",
-      "disposition": "codex-worker-dispatch",
-      "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+      "disposition": "retained-codex-contract",
+      "rationale": "File unchanged. The upstream edit only follows a heading removed from its shorter Opening a PR playbook, which Codex does not adopt."
     },
     {
       "path": "skills/poteto-mode/playbooks/babysit.md",
@@ -14315,39 +14348,39 @@
       "oldSha256": "d546a937ed800abe1d29aae8a689fb57212280fdde62fae1fc1dc7f2efd9d904",
       "newSha256": "06fed1fa997c8899d7365fb0f21c0177084fcb8d0561841d2eca753660f63a85",
       "disposition": "retained-codex-contract",
-      "rationale": "Keep the Codex GitHub watcher and verified review/merge controls."
+      "rationale": "File unchanged. Codex keeps the full merge-frontier loop instead of the shorter upstream version."
     },
     {
       "path": "skills/poteto-mode/playbooks/bug-fix.md",
       "kind": "changed",
       "oldSha256": "e58b534e020e19629cd47c15e4210e594edfacea212af1e558a1d55bd311b5b3",
       "newSha256": "eef68686ea0128d36979c39ce88f5cd5c248eb4e58f1ca3229692b9902961170",
-      "disposition": "codex-worker-dispatch",
-      "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+      "disposition": "adapted-codex-workflow",
+      "rationale": "Drop the reference to the retired architect fan-out before a fix is designed. Codex model selection stays in the runtime contract."
     },
     {
       "path": "skills/poteto-mode/playbooks/eval.md",
       "kind": "changed",
       "oldSha256": "a93d449a908236afa6645179651844094b1547dbab4e484cffcdda630e4b90bf",
-      "newSha256": "369bfda8bf305fb57bf4cabada7862c41dc21f1dc0ad7993cfcd29d0a4d99a68",
-      "disposition": "codex-worker-dispatch",
-      "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+      "newSha256": "196940939bf05151705705e333ef73e12beabe8c362f4a4593aa69fe6705cb9f",
+      "disposition": "adapted-codex-workflow",
+      "rationale": "Port preregistration, control arms, repeated trials, deterministic-first grading, and adherence checks. Codex uses supported task history and the arena judge fallback."
     },
     {
       "path": "skills/poteto-mode/playbooks/feature.md",
       "kind": "changed",
       "oldSha256": "f52d323f38a1ac2e8ab21b35e34bb10ab315436badfb74aa84bc466ee2ca522b",
       "newSha256": "beb7b527049eab12052deac8a32e6ee7f6cf26e7ebffb3c3f5d6cead1ec7df7e",
-      "disposition": "codex-worker-dispatch",
-      "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+      "disposition": "adapted-codex-workflow",
+      "rationale": "Update the design step to match the shorter architect workflow. Codex model selection stays in the runtime contract."
     },
     {
       "path": "skills/poteto-mode/playbooks/hillclimb.md",
       "kind": "changed",
       "oldSha256": "efa062bb4a02638fd3af64299eb398e6e4c5edc55d0a7c2bf42a0182b5cba959",
       "newSha256": "a1d71e026d648991646533539939641f33508d5a02340f5041482ddd58116216",
-      "disposition": "codex-worker-dispatch",
-      "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+      "disposition": "retained-codex-contract",
+      "rationale": "File unchanged. The upstream edit only drops the fast-versus-standard speed choice or changes a default model name. Codex model and effort selection lives in the runtime contract."
     },
     {
       "path": "skills/poteto-mode/playbooks/multi-phase-plan.md",
@@ -14355,7 +14388,7 @@
       "oldSha256": "e0da1ca5fc8c9213314126ec87a08d98219c451fc797fa02aaec20896757d46a",
       "newSha256": "98e0ed1acc5410fd23ed52cc399346c7c3f83f9f6f7068f8cc52d95ff84ab653",
       "disposition": "retained-codex-contract",
-      "rationale": "Keep the checked Codex program-plan variant that still serves downstream orchestration."
+      "rationale": "File unchanged. Codex keeps the plan skeleton and its checker instead of the shorter upstream version."
     },
     {
       "path": "skills/poteto-mode/playbooks/opening-a-pr.md",
@@ -14363,7 +14396,7 @@
       "oldSha256": "b22b7ad7cd102b99d334f4399ae1dba78e0aaf4bee2d5241fda71753c7ce48f9",
       "newSha256": "a14cf04833cd6a3eb899fb8814759c937294d0faa3da1ef09d568f45002026b4",
       "disposition": "retained-codex-contract",
-      "rationale": "Keep the equivalent ready-PR and 40-line description contracts through Codex-supported GitHub routes."
+      "rationale": "File unchanged. Codex keeps the detailed forge, stack, and description rules instead of the shorter upstream version."
     },
     {
       "path": "skills/poteto-mode/playbooks/orchestrate.md",
@@ -14378,56 +14411,56 @@
       "kind": "changed",
       "oldSha256": "bde825b47f11191ed396a5e3237a25e3b0a4d008ab1e09fbf4b74f5b0da198b1",
       "newSha256": "0eb3130e34798cdc0971eb1b3582856cb81023ccab0abeb64301458660be15a1",
-      "disposition": "codex-worker-dispatch",
-      "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+      "disposition": "retained-codex-contract",
+      "rationale": "File unchanged. The upstream edit only drops the fast-versus-standard speed choice or changes a default model name. Codex model and effort selection lives in the runtime contract."
     },
     {
       "path": "skills/poteto-mode/playbooks/refactoring.md",
       "kind": "changed",
       "oldSha256": "38a25e96ec0eabb86bdbfe53927d80bf26a786dac5f7f5bf505ae36f24802add",
       "newSha256": "f11ff3c3ff0ea09d3ce2db0a3c11be3a3c11c279c04b83324723d0e0f984755b",
-      "disposition": "codex-worker-dispatch",
-      "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+      "disposition": "adapted-codex-workflow",
+      "rationale": "Update the design step to match the shorter architect workflow. Codex model selection stays in the runtime contract."
     },
     {
       "path": "skills/poteto-mode/playbooks/runtime-forensics.md",
       "kind": "changed",
       "oldSha256": "3463372b578c28f27c236f2627f09b5c5b1e85e86db7399fb984f3892fb450f5",
       "newSha256": "79634d9bbc1a6fef3fa5c852c1c723d525f7fab45568e9637121e4afc058405f",
-      "disposition": "codex-worker-dispatch",
-      "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+      "disposition": "retained-codex-contract",
+      "rationale": "File unchanged. The upstream edit only drops the fast-versus-standard speed choice or changes a default model name. Codex model and effort selection lives in the runtime contract."
     },
     {
       "path": "skills/poteto-mode/playbooks/session-pickup.md",
       "kind": "changed",
       "oldSha256": "d194f2a7ef392c1598ef3f0e3b561370ca25c2c7a78308007af4aa46ada8ee12",
       "newSha256": "15a6b61eeb89e2dd66ab8254f7c6807694a06eb103342983a7620f10c942ecf9",
-      "disposition": "codex-worker-dispatch",
-      "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+      "disposition": "retained-codex-contract",
+      "rationale": "File unchanged. The upstream edit only drops the fast-versus-standard speed choice or changes a default model name. Codex model and effort selection lives in the runtime contract."
     },
     {
       "path": "skills/poteto-mode/playbooks/shipping.md",
       "kind": "changed",
       "oldSha256": "bf56339bdf7e0223bcff5abf4e8599e3f5b547b3fcc3b4ce9475e6e7dda14a9f",
       "newSha256": "486a6211859eeacfc9a85c7a9d2632b7dddecad189a6b2551212ef274ef1d85c",
-      "disposition": "codex-worker-dispatch",
-      "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+      "disposition": "retained-codex-contract",
+      "rationale": "File unchanged. Codex keeps its own one-PR-at-a-time landing loop and watcher steps instead of the upstream queued-stack watch."
     },
     {
       "path": "skills/poteto-mode/playbooks/trace-forensics.md",
       "kind": "changed",
       "oldSha256": "ef0bbf79856a4ae1a8993d54c1a1da159cb97623941b652c0069cf75a017e0f5",
       "newSha256": "a2d5e20b544835755407b9bdd945e2b595d2e5f826b44c438cbadf92e7efd797",
-      "disposition": "codex-worker-dispatch",
-      "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+      "disposition": "retained-codex-contract",
+      "rationale": "File unchanged. The upstream edit only drops the fast-versus-standard speed choice or changes a default model name. Codex model and effort selection lives in the runtime contract."
     },
     {
       "path": "skills/poteto-mode/playbooks/worktree-cleanup.md",
       "kind": "changed",
       "oldSha256": "be04ae0afe19d4a4da5bcc4e94455f68dbebd1cda6eb0f456ca0d358ecf76c00",
       "newSha256": "2d4d3dcc9e4ddff4770c5f2a254c7915e6bbed968861cfa0c3c45bd04f99b3a5",
-      "disposition": "codex-worker-dispatch",
-      "rationale": "Keep the Codex pilot and dispatch constraints; apply the shared worker kickoff for startup and any portable playbook changes."
+      "disposition": "retained-codex-contract",
+      "rationale": "File unchanged. The upstream edit only drops the fast-versus-standard speed choice or changes a default model name. Codex model and effort selection lives in the runtime contract."
     },
     {
       "path": "skills/poteto-mode/scripts/check-plan.mjs",
@@ -14657,7 +14690,7 @@
       "path": "skills/statechart/references/render.md",
       "kind": "changed",
       "oldSha256": "8cca446eb0c8f87f2ef7b97c4b149f59aacdc153134b4217c4bcde09b10ac3c4",
-      "newSha256": "f2f97456246a8ee2d06e2999b347248dd9697ead0b73be3d30030eefad1e1a9b",
+      "newSha256": "bc96fbf39d013fd8f580fba0a3a4edd49e939bf7e9c03f4f045cb6d13d897f84",
       "disposition": "adapted-codex-workflow",
       "rationale": "Bring in Lean chart rendering and retain the existing Pele install boundary."
     },
@@ -15441,7 +15474,7 @@
       "path": "skills/statechart/SKILL.md",
       "kind": "changed",
       "oldSha256": "010b7b4532406739b1c3a426d1a45f02bb618a42561fc96b3976e064a7f8384d",
-      "newSha256": "b43d453c3ce13b94128fe3eb3bd73fab88b584799bd99e1bd1e3905dec50a62f",
+      "newSha256": "2797da48cd8378b4667fca315d535f21340872763934db950b120ebb578f9e47",
       "disposition": "adapted-codex-workflow",
       "rationale": "Add Lean proof charts while preserving the Codex parent task's install and network authority."
     },

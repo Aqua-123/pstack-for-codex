@@ -1,0 +1,8 @@
+interface:
+  display_name: "No Prose"
+  short_description: "Replace enforceable agent docs with checks and prune the rest."
+  default_prompt: "Use $no-prose to audit the agent-facing docs in this repository."
+policy:
+  products:
+    - CODEX
+  allow_implicit_invocation: false

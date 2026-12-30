@@ -3,20 +3,20 @@
   "source": {
     "repository": "https://github.com/cursor/plugins",
     "subdirectory": "pstack",
-    "commit": "4d5593ed7f5d978ab643800443aad3d8c131d289",
-    "version": "0.15.49",
-    "retrievedAt": "2026-11-30",
+    "commit": "aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb",
+    "version": "0.15.51",
+    "retrievedAt": "2026-12-30",
     "license": "MIT",
     "licenseFile": "LICENSE"
   },
   "inventory": {
-    "fileCount": 642,
+    "fileCount": 643,
     "hashAlgorithm": "sha256"
   },
   "files": [
     {
       "path": ".cursor-plugin/plugin.json",
-      "sha256": "dc4301b77a7e4020c8ba0179fb1fe7f6b065f2482b8f8aafd03a57ef9274926d",
+      "sha256": "3e01703abde9e1449ce20e3cc89d206c75462eeed91e70518895c57c997356d4",
       "bytes": 722
     },
     {
@@ -141,8 +141,8 @@
     },
     {
       "path": "docs/guide/09-make-it-yours.md",
-      "sha256": "4df83ef7dc44364921a9663c7d426a1b4d0acab6a0490ef1769257b51b74e65a",
-      "bytes": 7989
+      "sha256": "13b1a5d079d5d493f9e9ab97bf3461b7eacd882bdc848bcb75bfd3ae810ddd51",
+      "bytes": 8822
     },
     {
       "path": "docs/guide/10-recipes-and-pitfalls.md",
@@ -196,13 +196,13 @@
     },
     {
       "path": "plugin.json",
-      "sha256": "17dbbf3dcda034e43121cc48e55399b5baf02e0e84290ab06f0e4b797e17979d",
+      "sha256": "2c873f28bbb638662ccbf5fcd9600c26fe872b63eb04a1fb29e773fe4044a622",
       "bytes": 619
     },
     {
       "path": "README.md",
-      "sha256": "c35f543c96e970360a7a57ef08af7dc4d123b02b93d91cb94b5f463052ba9b38",
-      "bytes": 28650
+      "sha256": "d748ce1975d7055beb10d8c50af9801cd7c5867c94b597b51cce6650ef7fe688",
+      "bytes": 28946
     },
     {
       "path": "skills/architect/SKILL.md",
@@ -315,19 +315,24 @@
       "bytes": 2668
     },
     {
+      "path": "skills/no-prose/SKILL.md",
+      "sha256": "95434ab1187858c5f8025a2186d8dbef1b0791d3ea184e246fc1e6b8bbb8d070",
+      "bytes": 4332
+    },
+    {
       "path": "skills/poteto-help/references/prompting.md",
       "sha256": "463f450c44a60afd001a2f69fdf8a5dea174351f339369b12ec3c41515e564d3",
       "bytes": 3166
     },
     {
       "path": "skills/poteto-help/references/recipes.md",
-      "sha256": "5323aca73a39a3b607c2bb22cd33551fe893563dfd4b104df838da010e9fc702",
-      "bytes": 3661
+      "sha256": "2ae5ce6cfd8724a23a01e95863768aa30f2128564327a5abb688a336f31727ce",
+      "bytes": 3860
     },
     {
       "path": "skills/poteto-help/SKILL.md",
-      "sha256": "44de18df5fd7ff21673e9ea83cd00f20059c0c0248a0cfbdcbd8f469a50e145b",
-      "bytes": 15628
+      "sha256": "6fe8944414549949da1f4ae23935c7b238a24c54a35b77314ce30d1a40614412",
+      "bytes": 15960
     },
     {
       "path": "skills/poteto-mode/playbooks/authoring-a-skill.md",
@@ -361,8 +366,8 @@
     },
     {
       "path": "skills/poteto-mode/playbooks/eval.md",
-      "sha256": "369bfda8bf305fb57bf4cabada7862c41dc21f1dc0ad7993cfcd29d0a4d99a68",
-      "bytes": 2695
+      "sha256": "196940939bf05151705705e333ef73e12beabe8c362f4a4593aa69fe6705cb9f",
+      "bytes": 4185
     },
     {
       "path": "skills/poteto-mode/playbooks/feature.md",
@@ -696,8 +701,8 @@
     },
     {
       "path": "skills/statechart/references/render.md",
-      "sha256": "f2f97456246a8ee2d06e2999b347248dd9697ead0b73be3d30030eefad1e1a9b",
-      "bytes": 8758
+      "sha256": "bc96fbf39d013fd8f580fba0a3a4edd49e939bf7e9c03f4f045cb6d13d897f84",
+      "bytes": 8525
     },
     {
       "path": "skills/statechart/scripts/backends/cfg.ts",
@@ -3181,8 +3186,8 @@
     },
     {
       "path": "skills/statechart/SKILL.md",
-      "sha256": "b43d453c3ce13b94128fe3eb3bd73fab88b584799bd99e1bd1e3905dec50a62f",
-      "bytes": 15395
+      "sha256": "2797da48cd8378b4667fca315d535f21340872763934db950b120ebb578f9e47",
+      "bytes": 13297
     },
     {
       "path": "skills/swarm/SKILL.md",

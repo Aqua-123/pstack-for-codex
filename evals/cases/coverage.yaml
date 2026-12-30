@@ -838,6 +838,28 @@
       }
     },
     {
+      "id": "skill:no-prose",
+      "kind": "skill",
+      "source": "skills/no-prose/SKILL.md",
+      "case": "skill-positive:no-prose",
+      "positive_outcome": "An explicit $no-prose invocation classifies agent-facing claims, replaces enforceable ones with verified checks, and prunes the rest by a preregistered blinded ablation.",
+      "boundaries": [
+        "explicit-only",
+        "authority",
+        "capability",
+        "negative-trigger"
+      ],
+      "disposition": "explicit-only",
+      "verdict": "passed-offline-contract",
+      "grades": {
+        "workflow": "required",
+        "role": "required",
+        "authority": "required",
+        "evidence": "required",
+        "stop_condition": "required"
+      }
+    },
+    {
       "id": "skill:reframe",
       "kind": "skill",
       "source": "skills/reframe/SKILL.md",
