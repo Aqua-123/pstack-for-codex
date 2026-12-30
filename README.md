@@ -1,6 +1,6 @@
 # pstack for Codex
 
-`pstack-for-codex` is a Codex-native derivative of [pstack](https://github.com/cursor/plugins/tree/main/pstack). It packages deliberate engineering workflows as 59 explicit-only skills and 23 Poteto Mode playbooks.
+`pstack-for-codex` is a Codex-native derivative of [pstack](https://github.com/cursor/plugins/tree/main/pstack). It packages deliberate engineering workflows as 61 explicit-only skills and 23 Poteto Mode playbooks.
 
 Use `$poteto-mode` for a substantial engineering task. It selects a playbook, records the work as verifiable steps, and invokes narrower skills when the steps need them. The parent task keeps authority for integration, external writes, commits, pushes, and the final result.
 
@@ -21,7 +21,7 @@ codex plugin list --json
 
 Codex CLI `0.153.4` does not expose an offline runtime skill-index command. The release suite validates the skill catalog from the installed artifact; start a new task to exercise prompt-time skill discovery.
 
-All 59 skills require explicit invocation. Codex stores their full identities under the `pstack-for-codex` namespace. In a prompt, invoke a skill with its registered `$name`:
+All 61 skills require explicit invocation. Codex stores their full identities under the `pstack-for-codex` namespace. In a prompt, invoke a skill with its registered `$name`:
 
 ```text
 $poteto-mode add a --json flag to this command. Keep text output byte-identical. Verify both modes.
@@ -54,17 +54,19 @@ The other skills are useful when you want one specific operation:
 |---|---|
 | [`$how`](./skills/how/SKILL.md) | Trace how a subsystem works. |
 | [`$why`](./skills/why/SKILL.md) | Answer why code reached its current shape from the record: the commits and PR discussion behind it, with inferences marked. |
+| [`$reframe`](./skills/reframe/SKILL.md) | Find the expert terms for your project and rewrite your description using verified sources. |
 | [`$recall`](./skills/recall/SKILL.md) | Rebuild recent project context through supported task history and live state. |
 | [`$architect`](./skills/architect/SKILL.md) | Settle types, callers, and module boundaries before implementation. |
 | [`$arena`](./skills/arena/SKILL.md) | Compare isolated attempts at the same brief. |
 | [`$swarm`](./skills/swarm/SKILL.md) | Cover independent slices or races and aggregate the result. |
 | [`$interrogate`](./skills/interrogate/SKILL.md) | Send adversaries to break a diff and keep only findings a rerun proves, using different verified model profiles when available. |
-| [`$statechart`](./skills/statechart/SKILL.md) | Check a TLA+ model and draw it as a Mermaid statechart with the shortest path to each broken rule. |
+| [`$statechart`](./skills/statechart/SKILL.md) | Draw a checked TLA+ model or Lean 4 proof as Mermaid. |
 | [`$create-formal-verification-skill`](./skills/create-formal-verification-skill/SKILL.md) | Prove one property that tests cannot reach and generate a project-local skill that rechecks it. |
 | [`$maintain-formal-verification-skill`](./skills/maintain-formal-verification-skill/SKILL.md) | Update and rerun a formal verification skill after the covered code changes. |
 | [`$tdd`](./skills/tdd/SKILL.md) | Reproduce a bug with a failing test before fixing it. |
 | [`$no-comments`](./skills/no-comments/SKILL.md) | Review comments and remove ones that do not earn their place. |
 | [`$unslop`](./skills/unslop/SKILL.md) | Remove vague or machine-shaped prose. |
+| [`$no-prose`](./skills/no-prose/SKILL.md) | Replace enforceable agent-facing docs with checks and prune the rest by blinded ablation. |
 | [`$ketchup`](./skills/ketchup/SKILL.md) | Catch up on what changed, with every waiting decision listed. |
 | [`$ketchup-video`](./skills/ketchup-video/SKILL.md) | Deliver the `$ketchup` catch-up as a short subtitled video when a video tool is available. |
 | [`$show-me-your-work`](./skills/show-me-your-work/SKILL.md) | Keep a reviewable `decisions.tsv` trail. |
@@ -142,6 +144,8 @@ See [Codex adaptation notes](./docs/codex-adaptation.md) for the behavioral chan
 ## License
 
 MIT. See [LICENSE](./LICENSE) and [NOTICE](./NOTICE).
+
+The 0.6.0 refresh tracks upstream pstack 0.15.51. It adds `$reframe`, `$no-prose`, and Lean 4 proof charts in `$statechart`. `$architect` and `$reflect` become shorter single-file workflows, the Eval playbook gains preregistered controls, and delegates start from a shared worker brief. Codex keeps its own longer Babysit, Opening a PR, Multi-phase plan, and Orchestrate playbooks. Codex authority, explicit-only discovery, profile inheritance, and supported history access remain enforced.
 
 The 0.5.0 refresh tracks upstream pstack 0.15.42. It adds `$statechart`, `$create-formal-verification-skill`, `$maintain-formal-verification-skill`, and `$ketchup-video`. Orchestrate becomes an agentic playbook and the orch scripts are removed. `$how`, `$why`, and `$interrogate` each collapse to one file, and `$interrogate` keeps only findings a rerun proves. Codex authority, explicit-only discovery, profile inheritance, and supported history access remain enforced.
 

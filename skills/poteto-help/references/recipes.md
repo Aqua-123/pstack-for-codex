@@ -7,6 +7,7 @@ Replace the placeholders with real paths, skills, and finish checks.
 - `$poteto-mode read <thread>. restate the underlying issue in your own words, in plain english.`
 - `$in-your-own-words <long or messy ask>`
 - `$sharpen <the prompt you're about to send>`
+- `$reframe <what you're building, in your own words>`
 - `$poteto-mode investigate why <symptom>. give me what we know, what data you used, and your best hypotheses. don't change any code yet.`
 - `use $how to understand <subsystem>. then use $why to find out why it broke recently.`
 - `$recall my work on <topic> from last week, then read <issue>.`
@@ -33,6 +34,7 @@ Replace the placeholders with real paths, skills, and finish checks.
 ## Review and ship
 
 - `$interrogate review the complete branch. Do not change code. Report real bugs or regressions.` Read the Dropped list too.
+- `$no-prose <directory or repository>` audits agent-facing markdown, encodes enforceable rules in code and lints, and prunes the rest by blinded ablation.
 - `$create-formal-verification-skill prove <property> holds in <module>, even when <steps> interleave or retry.` After merges or refactors in that code, run `$maintain-formal-verification-skill`.
 - `$swarm check each package under <directory> with its check script. Use one read-only worker for each package and return one report.`
 - `$poteto-mode prepare the pull request with small ordered commits and evidence in the description.`
